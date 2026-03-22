@@ -1,0 +1,22 @@
+# Android Studio project files
+*.iml
+.gradle/
+.idea/
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# Local settings
+local.properties
+
+# MacOS
+.DS_Store
+
+# Build outputs
+/build/
+/captures/
+/.externalNativeBuild/
+/.cxx/

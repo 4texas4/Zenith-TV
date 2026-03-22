@@ -1,0 +1,8 @@
+<resources>
+    <!-- Full-screen, no action bar theme for Android TV -->
+    <style name="Theme.ZenithTV" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>
